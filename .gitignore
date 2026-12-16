@@ -1,0 +1,29 @@
+# --- Secrets ---
+.env*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+
+# --- Data files ---
+*.parquet
+!tests/fixtures/*.parquet
+
+Data/
+data/
+
+*.duckdb
+*.duckdb.wal
+*.ff1pkl         # FastF1 cache files
+*.sqlite         # FastF1 HTTP cache
+
+# --- MLflow ---
+mlruns/
+
+# --- dbt ---
+
+# --- notebooks ---
+
+# --- OS/editor ---
