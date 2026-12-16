@@ -1,0 +1,25 @@
+[project]
+name = "f1pit"
+version = "0.1.0"
+description = "Point-in-time F1 pit-stop propensity model"
+readme = "README.md"
+authors = [
+    { name = "Carlos Santa", email = "75597669+cisanta1029@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-duckdb>=1.12.0",
+]
+
+[project.scripts]
+f1pit = "f1pit:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
