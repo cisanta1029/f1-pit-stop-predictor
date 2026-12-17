@@ -1,6 +1,7 @@
 # --- Secrets ---
 .env*
 !.env.example
+restic-pw.txt
 
 # --- Python ---
 __pycache__/
