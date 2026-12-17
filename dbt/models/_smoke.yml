@@ -1,0 +1,7 @@
+models:
+  - name: smoke
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null

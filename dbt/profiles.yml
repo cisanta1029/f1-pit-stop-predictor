@@ -1,0 +1,11 @@
+f1pit:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('F1_DATA_ROOT') }}/warehouse/f1pit.duckdb"
+      threads: 4
+    ci:
+      type: duckdb
+      path: ci.duckdb
+      threads: 4
